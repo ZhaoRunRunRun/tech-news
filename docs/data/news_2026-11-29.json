@@ -1,0 +1,845 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 04:42:09 CST",
+  "total": 87,
+  "categories": {
+    "international": [
+      {
+        "title": "Farewell",
+        "url": "https://github.com/p-e-w/heretic/issues/601",
+        "source": "Hacker News",
+        "score": 915,
+        "time": "19:42",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Claude Code sabotage: preliminary benchmarking",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "source": "Hacker News",
+        "score": 798,
+        "time": "18:37",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "source": "Hacker News",
+        "score": 796,
+        "time": "19:51",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+        "url": "https://unkernel.dev",
+        "source": "Hacker News",
+        "score": 543,
+        "time": "11:19",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Knuth: Moratorium on Error Reports",
+        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+        "source": "Hacker News",
+        "score": 492,
+        "time": "11:49",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Silently degrading the model's capabilities IS sabotage",
+        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "source": "Hacker News",
+        "score": 369,
+        "time": "23:55",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+        "source": "Hacker News",
+        "score": 341,
+        "time": "01:53",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "source": "Hacker News",
+        "score": 213,
+        "time": "19:57",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Diablo II",
+        "url": "https://www.filfre.net/2026/11/diablo-ii/",
+        "source": "Hacker News",
+        "score": 195,
+        "time": "17:54",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Computer Disease",
+        "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+        "source": "Hacker News",
+        "score": 137,
+        "time": "01:12",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Physics Breakthrough Simulator",
+        "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+        "source": "Hacker News",
+        "score": 128,
+        "time": "22:52",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "The race is not inevitable",
+        "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+        "source": "Hacker News",
+        "score": 122,
+        "time": "01:45",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Patrick Collison you are wrong about street furniture!",
+        "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+        "source": "Hacker News",
+        "score": 105,
+        "time": "01:49",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "5.0 Earthquake West of LA",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+        "source": "Hacker News",
+        "score": 74,
+        "time": "01:53",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Gmail \"Send as\" ends January 2027",
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "source": "Hacker News",
+        "score": 50,
+        "time": "04:07",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "elementalsouls / Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands"
+      },
+      {
+        "title": "obra / superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "An agentic skills framework &amp; software development methodology that works."
+      },
+      {
+        "title": "HKUDS / CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+      },
+      {
+        "title": "jingyaogong / minimind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+      },
+      {
+        "title": "cursor / plugins",
+        "url": "https://github.com/cursor/plugins",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "Cursor plugin specification and official plugins"
+      },
+      {
+        "title": "firecrawl / firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers "
+      },
+      {
+        "title": "nginx / nginx",
+        "url": "https://github.com/nginx/nginx",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "The official NGINX Open Source repository."
+      },
+      {
+        "title": "openvinotoolkit / openvino",
+        "url": "https://github.com/openvinotoolkit/openvino",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference"
+      },
+      {
+        "title": "cathrynlavery / diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and P"
+      },
+      {
+        "title": "mvanhorn / last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-11-29",
+        "category": "international",
+        "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - th"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Antigravity 被封号了",
+        "url": "https://www.v2ex.com/t/1260571",
+        "source": "V2EX",
+        "score": 52,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": ""
+      },
+      {
+        "title": "指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法",
+        "url": "https://www.v2ex.com/t/1260584",
+        "source": "V2EX",
+        "score": 29,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": ""
+      },
+      {
+        "title": "买了 gemini pro 年会员，我后悔了。",
+        "url": "https://www.v2ex.com/t/1260623",
+        "source": "V2EX",
+        "score": 27,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": ""
+      },
+      {
+        "title": "three.js地图数学基础(一)",
+        "url": "https://juejin.cn/post/7671107889684103174",
+        "source": "掘金",
+        "score": 3,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "本手册从坐标和投影开始，逐步构建一个独立的 Three.js 矢量瓦片教学引擎，最终建立完整的视口 cover、异步加载、GPU runtime、父子瓦片替换、"
+      },
+      {
+        "title": "uniapp、uniappx、flutter热更新、全量更新",
+        "url": "https://juejin.cn/post/7675221845486731264",
+        "source": "掘金",
+        "score": 1,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "app关于热更新与全量更新的知识点汇总。最近学的东西比较杂，汇总了关于uniapp、uniappx、flutter以及原生的理论知识。"
+      },
+      {
+        "title": "🐾 Day 5｜桌面数字人-接入llm可以对话啦",
+        "url": "https://juejin.cn/post/7678108780920815631",
+        "source": "掘金",
+        "score": 4,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "一、项目介绍：这是啥玩意儿？ 先唠两句背景。我在做一个叫 dg-man（桌面数字人） 的小软件，本质上是一只 趴在电脑桌面的 3D 虚拟桌宠 🐾。 它长这样： "
+      },
+      {
+        "title": "从 0 到 1 用 Electron 写一个 macOS 桌面宠物：透明置顶、状态机与全套养成玩法",
+        "url": "https://juejin.cn/post/7695651912991113243",
+        "source": "掘金",
+        "score": 1,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "从一张微信头像出发，用 Electron + TypeScript 从零做了一个 macOS 桌面宠物：透明置顶窗口、24 状态机动画、AI 生成 125 帧透"
+      },
+      {
+        "title": "大文件上传很难？学会这招，GB文件秒传不是梦",
+        "url": "https://juejin.cn/post/7672215917044596799",
+        "source": "掘金",
+        "score": 21,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "上传个大文件，网断了、浏览器崩了、用户跑了。老板问怎么还没好，你说'快传完了'——然后进度条卡在99%再也不动了。别急，分片上传、秒传、断点续传，这一篇从0到1"
+      },
+      {
+        "title": "前端工程师的 Java 后端 30 天快速入门（1）",
+        "url": "https://juejin.cn/post/7690807431082967074",
+        "source": "掘金",
+        "score": 2,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "假设你已经熟悉 TypeScript / JavaScript 与前端工程化，目标是在 30 天内具备独立设计、实现并交付一个中等复杂度后端服务的能力。"
+      },
+      {
+        "title": "2026最新款Electron41+React19+AntDesign电脑端后台管理系统Exe",
+        "url": "https://juejin.cn/post/7683443642280017935",
+        "source": "掘金",
+        "score": 10,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "2026/9最新跨平台实战研发Electron41+React19.2+AntDesign+Zustand5+Echarts+MockJS客户端通用后台框架系统"
+      },
+      {
+        "title": "一个人，4个岗位，20天：我用Cursor+Codex上线了一款微信小游戏",
+        "url": "https://juejin.cn/post/7681286465168769067",
+        "source": "掘金",
+        "score": 84,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "引言 哈喽大家好，我是亿元程序员，一位有着8年游戏行业经验的主程。 从零做一款微信小游戏，需要几个人？ 正常情况下，至少需要： 美术负责界面和游戏素材； 策划负"
+      },
+      {
+        "title": "AI 定义的 H5移动端 开发规范，直接抄作业！",
+        "url": "https://juejin.cn/post/7677161347231858694",
+        "source": "掘金",
+        "score": 9,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "本项目是**移动端 H5 Web 应用**，运行在原生 App（Android / iOS / HarmonyOS）的 webview 容器内，通过 JSBri"
+      },
+      {
+        "title": "支持独立部署的地图方案",
+        "url": "https://juejin.cn/post/7682362046578966580",
+        "source": "掘金",
+        "score": 92,
+        "time": "2026-11-29",
+        "category": "domestic",
+        "desc": "我们做城市治理大屏、数字孪生和应急指挥项目时，经常把高德地图 JSAPI 当作默认选择。本文以这份方案和石河子工程的落地结果为基础，讲清楚哪些能力可以自己搭建地"
+      }
+    ],
+    "trending": [
+      {
+        "title": "户籍工作人员把刘招男改成刘照嫣",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3",
+        "source": "微博热搜",
+        "score": 167000,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 167,000"
+      },
+      {
+        "title": "曼联0比4布伦特福德",
+        "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%940%E6%AF%944%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7",
+        "source": "微博热搜",
+        "score": 92975,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 92,975"
+      },
+      {
+        "title": "冰雪旅游全域升温燃动冬日文旅",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%86%B0%E9%9B%AA%E6%97%85%E6%B8%B8%E5%85%A8%E5%9F%9F%E5%8D%87%E6%B8%A9%E7%87%83%E5%8A%A8%E5%86%AC%E6%97%A5%E6%96%87%E6%97%85%23",
+        "source": "微博热搜",
+        "score": 71017,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 71,017"
+      },
+      {
+        "title": "霍启山娜然宣布恋情",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23",
+        "source": "微博热搜",
+        "score": 65607,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 65,607"
+      },
+      {
+        "title": "厉娜察觉被点煤气灯",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%AF%9F%E8%A7%89%E8%A2%AB%E7%82%B9%E7%85%A4%E6%B0%94%E7%81%AF",
+        "source": "微博热搜",
+        "score": 63126,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 63,126"
+      },
+      {
+        "title": "曝寡姐美队卷入私密录像风波",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%AF%A1%E5%A7%90%E7%BE%8E%E9%98%9F%E5%8D%B7%E5%85%A5%E7%A7%81%E5%AF%86%E5%BD%95%E5%83%8F%E9%A3%8E%E6%B3%A2%23",
+        "source": "微博热搜",
+        "score": 62030,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 62,030"
+      },
+      {
+        "title": "女生回应酒吧蹦迪偶遇于东来",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%94%9F%E5%9B%9E%E5%BA%94%E9%85%92%E5%90%A7%E8%B9%A6%E8%BF%AA%E5%81%B6%E9%81%87%E4%BA%8E%E4%B8%9C%E6%9D%A5%23",
+        "source": "微博热搜",
+        "score": 60069,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 60,069"
+      },
+      {
+        "title": "难怪都说霍家三兄弟三段婚事",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%9A%BE%E6%80%AA%E9%83%BD%E8%AF%B4%E9%9C%8D%E5%AE%B6%E4%B8%89%E5%85%84%E5%BC%9F%E4%B8%89%E6%AE%B5%E5%A9%9A%E4%BA%8B%23",
+        "source": "微博热搜",
+        "score": 44078,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 44,078"
+      },
+      {
+        "title": "宇树机器人杀进美国达人秀总决赛",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23",
+        "source": "微博热搜",
+        "score": 43724,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 43,724"
+      },
+      {
+        "title": "曼联10轮不胜",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BC%E8%81%9410%E8%BD%AE%E4%B8%8D%E8%83%9C%23",
+        "source": "微博热搜",
+        "score": 43373,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 43,373"
+      },
+      {
+        "title": "曝柳岩取关厉娜",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E6%9F%B3%E5%B2%A9%E5%8F%96%E5%85%B3%E5%8E%89%E5%A8%9C%23",
+        "source": "微博热搜",
+        "score": 42597,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 42,597"
+      },
+      {
+        "title": "司机送还遗失手机收100元乘客报警",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23",
+        "source": "微博热搜",
+        "score": 41671,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 41,671"
+      },
+      {
+        "title": "易烊千玺回复了王俊凯王源",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA%E5%9B%9E%E5%A4%8D%E4%BA%86%E7%8E%8B%E4%BF%8A%E5%87%AF%E7%8E%8B%E6%BA%90%23",
+        "source": "微博热搜",
+        "score": 41410,
+        "time": "11-29 04:42",
+        "label": "热",
+        "category": "trending",
+        "desc": "热度 41,410"
+      },
+      {
+        "title": "霍家三个儿媳三种国籍",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%AE%B6%E4%B8%89%E4%B8%AA%E5%84%BF%E5%AA%B3%E4%B8%89%E7%A7%8D%E5%9B%BD%E7%B1%8D%23",
+        "source": "微博热搜",
+        "score": 40117,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 40,117"
+      },
+      {
+        "title": "白小纯只记得沙特道歉的原因",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%AA%E8%AE%B0%E5%BE%97%E6%B2%99%E7%89%B9%E9%81%93%E6%AD%89%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+        "source": "微博热搜",
+        "score": 40109,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 40,109"
+      },
+      {
+        "title": "张泉灵评论区被质问哭什么",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%B3%89%E7%81%B5%E8%AF%84%E8%AE%BA%E5%8C%BA%E8%A2%AB%E8%B4%A8%E9%97%AE%E5%93%AD%E4%BB%80%E4%B9%88",
+        "source": "微博热搜",
+        "score": 38343,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 38,343"
+      },
+      {
+        "title": "王安宇王楚然抽象开团秒跟",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AE%89%E5%AE%87%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%8A%BD%E8%B1%A1%E5%BC%80%E5%9B%A2%E7%A7%92%E8%B7%9F%23",
+        "source": "微博热搜",
+        "score": 38186,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 38,186"
+      },
+      {
+        "title": "为什么很少看到青海IP",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BE%88%E5%B0%91%E7%9C%8B%E5%88%B0%E9%9D%92%E6%B5%B7IP",
+        "source": "微博热搜",
+        "score": 37221,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 37,221"
+      },
+      {
+        "title": "李思潼获金狮大赏影后",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%80%9D%E6%BD%BC%E8%8E%B7%E9%87%91%E7%8B%AE%E5%A4%A7%E8%B5%8F%E5%BD%B1%E5%90%8E%23",
+        "source": "微博热搜",
+        "score": 33663,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 33,663"
+      },
+      {
+        "title": "女子将40万黄金放车顶开一路忘拿",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%B0%8640%E4%B8%87%E9%BB%84%E9%87%91%E6%94%BE%E8%BD%A6%E9%A1%B6%E5%BC%80%E4%B8%80%E8%B7%AF%E5%BF%98%E6%8B%BF%23",
+        "source": "微博热搜",
+        "score": 31136,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 31,136"
+      },
+      {
+        "title": "我从未如此佩服豆包",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E4%BB%8E%E6%9C%AA%E5%A6%82%E6%AD%A4%E4%BD%A9%E6%9C%8D%E8%B1%86%E5%8C%85",
+        "source": "微博热搜",
+        "score": 30833,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 30,833"
+      },
+      {
+        "title": "真想和好不会让全网当判官",
+        "url": "https://s.weibo.com/weibo?q=%E7%9C%9F%E6%83%B3%E5%92%8C%E5%A5%BD%E4%B8%8D%E4%BC%9A%E8%AE%A9%E5%85%A8%E7%BD%91%E5%BD%93%E5%88%A4%E5%AE%98",
+        "source": "微博热搜",
+        "score": 30101,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 30,101"
+      },
+      {
+        "title": "建议低谷期的人多逛市中心的商场",
+        "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%BD%8E%E8%B0%B7%E6%9C%9F%E7%9A%84%E4%BA%BA%E5%A4%9A%E9%80%9B%E5%B8%82%E4%B8%AD%E5%BF%83%E7%9A%84%E5%95%86%E5%9C%BA",
+        "source": "微博热搜",
+        "score": 29783,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 29,783"
+      },
+      {
+        "title": "伞兵录完后会友期直播嗓子哑了",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5%E5%BD%95%E5%AE%8C%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%9B%B4%E6%92%AD%E5%97%93%E5%AD%90%E5%93%91%E4%BA%86%23",
+        "source": "微博热搜",
+        "score": 28863,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,863"
+      },
+      {
+        "title": "娜然合照中与霍母亲密牵手",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E5%90%88%E7%85%A7%E4%B8%AD%E4%B8%8E%E9%9C%8D%E6%AF%8D%E4%BA%B2%E5%AF%86%E7%89%B5%E6%89%8B%23",
+        "source": "微博热搜",
+        "score": 28292,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,292"
+      },
+      {
+        "title": "白小纯长得帅就算唱歌也这么算了",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%95%BF%E5%BE%97%E5%B8%85%E5%B0%B1%E7%AE%97%E5%94%B1%E6%AD%8C%E4%B9%9F%E8%BF%99%E4%B9%88%E7%AE%97%E4%BA%86%23",
+        "source": "微博热搜",
+        "score": 28249,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,249"
+      },
+      {
+        "title": "两京十五日热播带火南京文旅",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%83%AD%E6%92%AD%E5%B8%A6%E7%81%AB%E5%8D%97%E4%BA%AC%E6%96%87%E6%97%85",
+        "source": "微博热搜",
+        "score": 28249,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,249"
+      },
+      {
+        "title": "家长熬夜刷手机孩子迟到",
+        "url": "https://s.weibo.com/weibo?q=%E5%AE%B6%E9%95%BF%E7%86%AC%E5%A4%9C%E5%88%B7%E6%89%8B%E6%9C%BA%E5%AD%A9%E5%AD%90%E8%BF%9F%E5%88%B0",
+        "source": "微博热搜",
+        "score": 28248,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,248"
+      },
+      {
+        "title": "最强厄尔尼诺将影响我国今冬明春",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%B0%86%E5%BD%B1%E5%93%8D%E6%88%91%E5%9B%BD%E4%BB%8A%E5%86%AC%E6%98%8E%E6%98%A5%23",
+        "source": "微博热搜",
+        "score": 28247,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,247"
+      },
+      {
+        "title": "美媒卧底中国电子市场闹大笑话",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%AA%92%E5%8D%A7%E5%BA%95%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%AD%90%E5%B8%82%E5%9C%BA%E9%97%B9%E5%A4%A7%E7%AC%91%E8%AF%9D%23",
+        "source": "微博热搜",
+        "score": 28245,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,245"
+      },
+      {
+        "title": "青稚打完比赛回来家变天了",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%89%93%E5%AE%8C%E6%AF%94%E8%B5%9B%E5%9B%9E%E6%9D%A5%E5%AE%B6%E5%8F%98%E5%A4%A9%E4%BA%86%23",
+        "source": "微博热搜",
+        "score": 28245,
+        "time": "11-29 04:42",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 28,245"
+      },
+      {
+        "title": "韩网热议BLG新AD",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E7%BD%91%E7%83%AD%E8%AE%AEBLG%E6%96%B0AD%23",
+        "source": "微博热搜",
+        "score": 28244,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,244"
+      },
+      {
+        "title": "两京十五日史冠",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%8F%B2%E5%86%A0%23",
+        "source": "微博热搜",
+        "score": 28243,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,243"
+      },
+      {
+        "title": "许飞20周年演唱会",
+        "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E20%E5%91%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "source": "微博热搜",
+        "score": 28242,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,242"
+      },
+      {
+        "title": "两京十五日对比大明王朝1566",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%AF%B9%E6%AF%94%E5%A4%A7%E6%98%8E%E7%8E%8B%E6%9C%9D1566",
+        "source": "微博热搜",
+        "score": 28240,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,240"
+      },
+      {
+        "title": "证监会严肃查处南京路宝宝总",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%A5%E8%82%83%E6%9F%A5%E5%A4%84%E5%8D%97%E4%BA%AC%E8%B7%AF%E5%AE%9D%E5%AE%9D%E6%80%BB%23",
+        "source": "微博热搜",
+        "score": 28240,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,240"
+      },
+      {
+        "title": "戚薇和李承铉真的好有前瞻性",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%9A%E8%96%87%E5%92%8C%E6%9D%8E%E6%89%BF%E9%93%89%E7%9C%9F%E7%9A%84%E5%A5%BD%E6%9C%89%E5%89%8D%E7%9E%BB%E6%80%A7%23",
+        "source": "微博热搜",
+        "score": 28239,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,239"
+      },
+      {
+        "title": "金狮大赏获奖名单",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E7%8B%AE%E5%A4%A7%E8%B5%8F%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95%23",
+        "source": "微博热搜",
+        "score": 28237,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,237"
+      },
+      {
+        "title": "结婚千万不能找同村的",
+        "url": "https://s.weibo.com/weibo?q=%E7%BB%93%E5%A9%9A%E5%8D%83%E4%B8%87%E4%B8%8D%E8%83%BD%E6%89%BE%E5%90%8C%E6%9D%91%E7%9A%84",
+        "source": "微博热搜",
+        "score": 28237,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,237"
+      },
+      {
+        "title": "温瑞博世青赛4冠王",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B8%A9%E7%91%9E%E5%8D%9A%E4%B8%96%E9%9D%92%E8%B5%9B4%E5%86%A0%E7%8E%8B%23",
+        "source": "微博热搜",
+        "score": 28235,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,235"
+      },
+      {
+        "title": "蔡徐坤唱了张国荣的我",
+        "url": "https://s.weibo.com/weibo?q=%E8%94%A1%E5%BE%90%E5%9D%A4%E5%94%B1%E4%BA%86%E5%BC%A0%E5%9B%BD%E8%8D%A3%E7%9A%84%E6%88%91",
+        "source": "微博热搜",
+        "score": 28234,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,234"
+      },
+      {
+        "title": "歌手鹿晗",
+        "url": "https://s.weibo.com/weibo?q=%E6%AD%8C%E6%89%8B%E9%B9%BF%E6%99%97",
+        "source": "微博热搜",
+        "score": 28233,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,233"
+      },
+      {
+        "title": "三亚选对地方不会被宰",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%89%E4%BA%9A%E9%80%89%E5%AF%B9%E5%9C%B0%E6%96%B9%E4%B8%8D%E4%BC%9A%E8%A2%AB%E5%AE%B0",
+        "source": "微博热搜",
+        "score": 28233,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,233"
+      },
+      {
+        "title": "妈妈上厕所用玩具把孩子铐围栏上",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E4%B8%8A%E5%8E%95%E6%89%80%E7%94%A8%E7%8E%A9%E5%85%B7%E6%8A%8A%E5%AD%A9%E5%AD%90%E9%93%90%E5%9B%B4%E6%A0%8F%E4%B8%8A%23",
+        "source": "微博热搜",
+        "score": 28231,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,231"
+      },
+      {
+        "title": "董明珠称骂人并无恶意",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%91%A3%E6%98%8E%E7%8F%A0%E7%A7%B0%E9%AA%82%E4%BA%BA%E5%B9%B6%E6%97%A0%E6%81%B6%E6%84%8F%23",
+        "source": "微博热搜",
+        "score": 28230,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,230"
+      },
+      {
+        "title": "巴基斯坦总理天地通话秀中文",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%80%BB%E7%90%86%E5%A4%A9%E5%9C%B0%E9%80%9A%E8%AF%9D%E7%A7%80%E4%B8%AD%E6%96%87%23",
+        "source": "微博热搜",
+        "score": 28229,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,229"
+      },
+      {
+        "title": "成毅第6部破万剧",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%90%E6%AF%85%E7%AC%AC6%E9%83%A8%E7%A0%B4%E4%B8%87%E5%89%A7%23",
+        "source": "微博热搜",
+        "score": 28229,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,229"
+      },
+      {
+        "title": "上海高架3车碰撞肇事车撞飞",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E9%AB%98%E6%9E%B63%E8%BD%A6%E7%A2%B0%E6%92%9E%E8%82%87%E4%BA%8B%E8%BD%A6%E6%92%9E%E9%A3%9E%23",
+        "source": "微博热搜",
+        "score": 28227,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,227"
+      },
+      {
+        "title": "吴世勋晒与周冬雨合照",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E4%B8%96%E5%8B%8B%E6%99%92%E4%B8%8E%E5%91%A8%E5%86%AC%E9%9B%A8%E5%90%88%E7%85%A7%23",
+        "source": "微博热搜",
+        "score": 28227,
+        "time": "11-29 04:42",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 28,227"
+      }
+    ]
+  }
+}
