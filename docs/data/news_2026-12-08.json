@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 10:44:23 CST",
+  "total": 85,
+  "categories": {
+    "international": [
+      {
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "source": "Hacker News",
+        "score": 693,
+        "time": "02:46",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Critical Vulnerability Chain in TeamViewer Clients",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "source": "Hacker News",
+        "score": 525,
+        "time": "19:35",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "source": "Hacker News",
+        "score": 457,
+        "time": "01:00",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "source": "Hacker News",
+        "score": 408,
+        "time": "05:06",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Ask HN: Is Learning a Waste of Time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "source": "Hacker News",
+        "score": 375,
+        "time": "01:37",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Small acts of kindness matter more than you think (2023)",
+        "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+        "source": "Hacker News",
+        "score": 293,
+        "time": "00:44",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "source": "Hacker News",
+        "score": 263,
+        "time": "03:49",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "source": "Hacker News",
+        "score": 195,
+        "time": "23:39",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Xbox partners CLI",
+        "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+        "source": "Hacker News",
+        "score": 174,
+        "time": "20:13",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+        "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "source": "Hacker News",
+        "score": 171,
+        "time": "05:20",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+        "url": "https://defyallchallenges.com/",
+        "source": "Hacker News",
+        "score": 157,
+        "time": "03:11",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "source": "Hacker News",
+        "score": 105,
+        "time": "08:55",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+        "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+        "source": "Hacker News",
+        "score": 55,
+        "time": "23:33",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "Beyond the Theorem Economy",
+        "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+        "source": "Hacker News",
+        "score": 52,
+        "time": "07:56",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "First footage of an anglerfish sucking prey into its toothed maw",
+        "url": "https://www.cbc.ca/lite/story/9.7447059",
+        "source": "Hacker News",
+        "score": 46,
+        "time": "09:50",
+        "category": "international",
+        "desc": ""
+      },
+      {
+        "title": "RinDig / icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent a"
+      },
+      {
+        "title": "Niko1221 / Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc"
+      },
+      {
+        "title": "bitcoin / bitcoin",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Bitcoin Core integration/staging tree"
+      },
+      {
+        "title": "thesysdev / openui",
+        "url": "https://github.com/thesysdev/openui",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "The Open Standard for Generative UI"
+      },
+      {
+        "title": "Infisical / infisical",
+        "url": "https://github.com/Infisical/infisical",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+      },
+      {
+        "title": "jesdga95 / basalt",
+        "url": "https://github.com/jesdga95/basalt",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Local inference engine optimized for NVIDIA Blackwell"
+      },
+      {
+        "title": "magnitudedev / magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd"
+      },
+      {
+        "title": "unslothai / unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniM"
+      },
+      {
+        "title": "jundot / omlx",
+        "url": "https://github.com/jundot/omlx",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the"
+      },
+      {
+        "title": "lukasz-madon / awesome-remote-job",
+        "url": "https://github.com/lukasz-madon/awesome-remote-job",
+        "source": "GitHub Trending",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "international",
+        "desc": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-py"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "有人能和我讲讲 orca 的优势在哪呢，我怎么感觉和 codex、Claude code 没啥区别呢",
+        "url": "https://www.v2ex.com/t/1262688",
+        "source": "V2EX",
+        "score": 37,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": ""
+      },
+      {
+        "title": "🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景",
+        "url": "https://juejin.cn/post/7712561672912896027",
+        "source": "掘金",
+        "score": 14,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "前言 Hello~大家好，我是FatMii。 做过大模型落地、搭过私有知识库的朋友，大概率都踩过RAG的坑。 近些年，私有文档问答、企业知识落地几乎是RAG的天"
+      },
+      {
+        "title": "太好了！NestJS 12 大版本转向 ESM，新项目默认构建换 Rspack",
+        "url": "https://juejin.cn/post/7681204371800948736",
+        "source": "掘金",
+        "score": 18,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "截至 2026 年 9 月 2 日，@nestjs/core 在 npm 的 latest 已经是 12.0.1。12.0.0 是 v12 这条大版本线的首个正"
+      },
+      {
+        "title": "周下载量1.1亿的Tailwind，为什么养不活自己？",
+        "url": "https://juejin.cn/post/7686054741464694826",
+        "source": "掘金",
+        "score": 21,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "一、杀死Tailwind的，恰恰是AI Tailwind的商业模式曾经很清晰：框架免费开源，靠卖付费组件库（Tailwind Plus、ui.sh）赚钱。开发者"
+      },
+      {
+        "title": "你真的了解JSBridge吗？",
+        "url": "https://juejin.cn/post/7676097646553841691",
+        "source": "掘金",
+        "score": 1,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "从事H5移动端开发这么多年，你是否还是只停留在JSBridge的调用，我将通过一个简易案例让你进一步了解它的工作流程......"
+      },
+      {
+        "title": "告别硬编码下拉选项：Vue 3 企业项目字典化改造实录",
+        "url": "https://juejin.cn/post/7694205589761064975",
+        "source": "掘金",
+        "score": 0,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "背景：一个\"全是硬编码\"的配置页 最近在改造某业务系统里的一个配置管理页面。功能本身不复杂：规则列表 + 详情页双 Tab（阈值配置、参数配置），里面散布着设备"
+      },
+      {
+        "title": "给登录续期加上自动重试前，我会先划清这几条边",
+        "url": "https://juejin.cn/post/7714215052098912291",
+        "source": "掘金",
+        "score": 2,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "加载列表遇到登录过期，刷新凭证后再查一次，很自然。 于是我们很容易把它抽象为“请求失败 → 恢复会话 → 原样重发”，统一放进拦截器。 但当这个拦截器也接管建单"
+      },
+      {
+        "title": "uni-app x 的 Signature 签名板与练字格，一个组件多端支持 App/鸿蒙/H5/小程序",
+        "url": "https://juejin.cn/post/7713421043818184738",
+        "source": "掘金",
+        "score": 5,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "uView ProX Signature 多功能签名板，支持手写签名·撤销·清空·导出，一套代码兼容App/H5/小程序"
+      },
+      {
+        "title": "基于时间戳校验的 SPA 无感知强制刷新方案",
+        "url": "https://juejin.cn/post/7676098231411802150",
+        "source": "掘金",
+        "score": 3,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "发布了新版本，但用户（尤其在企业微信里）打开的还是旧页面。针对这个问题，我在手动刷新的基础上增加了版本自动更新功能。"
+      },
+      {
+        "title": "前端工程师的 Java 后端 30 天快速入门（1）",
+        "url": "https://juejin.cn/post/7690807431082967074",
+        "source": "掘金",
+        "score": 8,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "假设你已经熟悉 TypeScript / JavaScript 与前端工程化，目标是在 30 天内具备独立设计、实现并交付一个中等复杂度后端服务的能力。"
+      },
+      {
+        "title": "12个UI组件库，Star最低的下载最多",
+        "url": "https://juejin.cn/post/7695700837499519014",
+        "source": "掘金",
+        "score": 38,
+        "time": "2026-12-08",
+        "category": "domestic",
+        "desc": "12 个库里，GitHub Star 最低的那一个——它某个子包每周被下载 1.83 亿次。 而 Star 排第四的那一个，最后一次提交代码是半年前。 两条都不"
+      }
+    ],
+    "trending": [
+      {
+        "title": "特朗普说我不在乎他12岁还是100岁",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E6%88%91%E4%B8%8D%E5%9C%A8%E4%B9%8E%E4%BB%9612%E5%B2%81%E8%BF%98%E6%98%AF100%E5%B2%81%23",
+        "source": "微博热搜",
+        "score": 1642616,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 1,642,616"
+      },
+      {
+        "title": "没有成本全是利润",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23",
+        "source": "微博热搜",
+        "score": 1057886,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 1,057,886"
+      },
+      {
+        "title": "珠海抬头就是航展名场面",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8F%A0%E6%B5%B7%E6%8A%AC%E5%A4%B4%E5%B0%B1%E6%98%AF%E8%88%AA%E5%B1%95%E5%90%8D%E5%9C%BA%E9%9D%A2%23",
+        "source": "微博热搜",
+        "score": 881699,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 881,699"
+      },
+      {
+        "title": "新跑男和五哈的出场费",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E8%B7%91%E7%94%B7%E5%92%8C%E4%BA%94%E5%93%88%E7%9A%84%E5%87%BA%E5%9C%BA%E8%B4%B9%23",
+        "source": "微博热搜",
+        "score": 817865,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 817,865"
+      },
+      {
+        "title": "桂D7B755隧道教科书式救援",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%A1%82D7B755%E9%9A%A7%E9%81%93%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E6%8F%B4%23",
+        "source": "微博热搜",
+        "score": 515147,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 515,147"
+      },
+      {
+        "title": "多家车企智驾要收费了",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E8%A6%81%E6%94%B6%E8%B4%B9%E4%BA%86%23",
+        "source": "微博热搜",
+        "score": 428103,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 428,103"
+      },
+      {
+        "title": "哥哥聊天只打字妹妹报警确认其遇害",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%93%A5%E5%93%A5%E8%81%8A%E5%A4%A9%E5%8F%AA%E6%89%93%E5%AD%97%E5%A6%B9%E5%A6%B9%E6%8A%A5%E8%AD%A6%E7%A1%AE%E8%AE%A4%E5%85%B6%E9%81%87%E5%AE%B3%23",
+        "source": "微博热搜",
+        "score": 420140,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 420,140"
+      },
+      {
+        "title": "田嘉瑞陈妍希领衔主演百妖谱",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E5%98%89%E7%91%9E%E9%99%88%E5%A6%8D%E5%B8%8C%E9%A2%86%E8%A1%94%E4%B8%BB%E6%BC%94%E7%99%BE%E5%A6%96%E8%B0%B1%23",
+        "source": "微博热搜",
+        "score": 352549,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 352,549"
+      },
+      {
+        "title": "U17世界杯四强欧洲球队占3席",
+        "url": "https://s.weibo.com/weibo?q=%23U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E5%BC%BA%E6%AC%A7%E6%B4%B2%E7%90%83%E9%98%9F%E5%8D%A03%E5%B8%AD%23",
+        "source": "微博热搜",
+        "score": 333814,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 333,814"
+      },
+      {
+        "title": "女童住院遭猥亵母亲将追究医院责任",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E4%BD%8F%E9%99%A2%E9%81%AD%E7%8C%A5%E4%BA%B5%E6%AF%8D%E4%BA%B2%E5%B0%86%E8%BF%BD%E7%A9%B6%E5%8C%BB%E9%99%A2%E8%B4%A3%E4%BB%BB%23",
+        "source": "微博热搜",
+        "score": 321852,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 321,852"
+      },
+      {
+        "title": "短剧顶流刘念事件",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%9F%AD%E5%89%A7%E9%A1%B6%E6%B5%81%E5%88%98%E5%BF%B5%E4%BA%8B%E4%BB%B6%23",
+        "source": "微博热搜",
+        "score": 318872,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 318,872"
+      },
+      {
+        "title": "李昀锐李雪领衔主演",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%98%80%E9%94%90%E6%9D%8E%E9%9B%AA%E9%A2%86%E8%A1%94%E4%B8%BB%E6%BC%94%23",
+        "source": "微博热搜",
+        "score": 288107,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 288,107"
+      },
+      {
+        "title": "张震岳方回应低俗言论",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9C%87%E5%B2%B3%E6%96%B9%E5%9B%9E%E5%BA%94%E4%BD%8E%E4%BF%97%E8%A8%80%E8%AE%BA%23",
+        "source": "微博热搜",
+        "score": 283174,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 283,174"
+      },
+      {
+        "title": "陈赫 贤合庄",
+        "url": "https://s.weibo.com/weibo?q=%E9%99%88%E8%B5%AB%20%E8%B4%A4%E5%90%88%E5%BA%84",
+        "source": "微博热搜",
+        "score": 255583,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 255,583"
+      },
+      {
+        "title": "女童抑郁住院期间遭患者家属猥亵",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E6%8A%91%E9%83%81%E4%BD%8F%E9%99%A2%E6%9C%9F%E9%97%B4%E9%81%AD%E6%82%A3%E8%80%85%E5%AE%B6%E5%B1%9E%E7%8C%A5%E4%BA%B5%23",
+        "source": "微博热搜",
+        "score": 250633,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 250,633"
+      },
+      {
+        "title": "曝黄旭熙要结婚",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%BB%84%E6%97%AD%E7%86%99%E8%A6%81%E7%BB%93%E5%A9%9A%23",
+        "source": "微博热搜",
+        "score": 247355,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 247,355"
+      },
+      {
+        "title": "王安宇无缝进组",
+        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84",
+        "source": "微博热搜",
+        "score": 238097,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 238,097"
+      },
+      {
+        "title": "白小纯8个密友 青稚",
+        "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF8%E4%B8%AA%E5%AF%86%E5%8F%8B%20%E9%9D%92%E7%A8%9A",
+        "source": "微博热搜",
+        "score": 208041,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 208,041"
+      },
+      {
+        "title": "段永平 Claude可以写99%的代码",
+        "url": "https://s.weibo.com/weibo?q=%E6%AE%B5%E6%B0%B8%E5%B9%B3%20Claude%E5%8F%AF%E4%BB%A5%E5%86%9999%25%E7%9A%84%E4%BB%A3%E7%A0%81",
+        "source": "微博热搜",
+        "score": 207712,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 207,712"
+      },
+      {
+        "title": "中国厨师遇害17岁嫌犯按成人程序受审",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B317%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%8C%89%E6%88%90%E4%BA%BA%E7%A8%8B%E5%BA%8F%E5%8F%97%E5%AE%A1%23",
+        "source": "微博热搜",
+        "score": 207392,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 207,392"
+      },
+      {
+        "title": "优衣库将检查VOGUE试穿商品",
+        "url": "https://s.weibo.com/weibo?q=%E4%BC%98%E8%A1%A3%E5%BA%93%E5%B0%86%E6%A3%80%E6%9F%A5VOGUE%E8%AF%95%E7%A9%BF%E5%95%86%E5%93%81",
+        "source": "微博热搜",
+        "score": 206740,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 206,740"
+      },
+      {
+        "title": "张震岳的妻子是ALin的表妹",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9C%87%E5%B2%B3%E7%9A%84%E5%A6%BB%E5%AD%90%E6%98%AFALin%E7%9A%84%E8%A1%A8%E5%A6%B9%23",
+        "source": "微博热搜",
+        "score": 206162,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 206,162"
+      },
+      {
+        "title": "在美华人与黑人矛盾激化",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BE%8E%E5%8D%8E%E4%BA%BA%E4%B8%8E%E9%BB%91%E4%BA%BA%E7%9F%9B%E7%9B%BE%E6%BF%80%E5%8C%96%23",
+        "source": "微博热搜",
+        "score": 205647,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 205,647"
+      },
+      {
+        "title": "陈赫家里到处漏水只有健身房不漏",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%AE%B6%E9%87%8C%E5%88%B0%E5%A4%84%E6%BC%8F%E6%B0%B4%E5%8F%AA%E6%9C%89%E5%81%A5%E8%BA%AB%E6%88%BF%E4%B8%8D%E6%BC%8F%23",
+        "source": "微博热搜",
+        "score": 204803,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 204,803"
+      },
+      {
+        "title": "疱疹病毒一次感染终身携带",
+        "url": "https://s.weibo.com/weibo?q=%E7%96%B1%E7%96%B9%E7%97%85%E6%AF%92%E4%B8%80%E6%AC%A1%E6%84%9F%E6%9F%93%E7%BB%88%E8%BA%AB%E6%90%BA%E5%B8%A6",
+        "source": "微博热搜",
+        "score": 204529,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 204,529"
+      },
+      {
+        "title": "青稚 益禾堂",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%20%E7%9B%8A%E7%A6%BE%E5%A0%82",
+        "source": "微博热搜",
+        "score": 204029,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 204,029"
+      },
+      {
+        "title": "成毅兑现给林更新的承诺",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%90%E6%AF%85%E5%85%91%E7%8E%B0%E7%BB%99%E6%9E%97%E6%9B%B4%E6%96%B0%E7%9A%84%E6%89%BF%E8%AF%BA%23",
+        "source": "微博热搜",
+        "score": 203287,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 203,287"
+      },
+      {
+        "title": "已婚女子趁男友午睡将其杀害",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B2%E5%A9%9A%E5%A5%B3%E5%AD%90%E8%B6%81%E7%94%B7%E5%8F%8B%E5%8D%88%E7%9D%A1%E5%B0%86%E5%85%B6%E6%9D%80%E5%AE%B3%23",
+        "source": "微博热搜",
+        "score": 202720,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 202,720"
+      },
+      {
+        "title": "见春天",
+        "url": "https://s.weibo.com/weibo?q=%E8%A7%81%E6%98%A5%E5%A4%A9",
+        "source": "微博热搜",
+        "score": 202371,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 202,371"
+      },
+      {
+        "title": "英伟达美股市值4天蒸发41700亿元",
+        "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%BE%8E%E8%82%A1%E5%B8%82%E5%80%BC4%E5%A4%A9%E8%92%B8%E5%8F%9141700%E4%BA%BF%E5%85%83",
+        "source": "微博热搜",
+        "score": 200305,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 200,305"
+      },
+      {
+        "title": "这一停救下一条命",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E4%B8%80%E5%81%9C%E6%95%91%E4%B8%8B%E4%B8%80%E6%9D%A1%E5%91%BD%23",
+        "source": "微博热搜",
+        "score": 200051,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 200,051"
+      },
+      {
+        "title": "95后女生1年花3万元保养身体",
+        "url": "https://s.weibo.com/weibo?q=%2395%E5%90%8E%E5%A5%B3%E7%94%9F1%E5%B9%B4%E8%8A%B13%E4%B8%87%E5%85%83%E4%BF%9D%E5%85%BB%E8%BA%AB%E4%BD%93%23",
+        "source": "微博热搜",
+        "score": 199546,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 199,546"
+      },
+      {
+        "title": "178厘米儿子不满14岁还得挂儿科",
+        "url": "https://s.weibo.com/weibo?q=%23178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%23",
+        "source": "微博热搜",
+        "score": 198917,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 198,917"
+      },
+      {
+        "title": "几十名挑山工抬1.5吨变压器游客发声",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%87%A0%E5%8D%81%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E6%B8%B8%E5%AE%A2%E5%8F%91%E5%A3%B0%23",
+        "source": "微博热搜",
+        "score": 196713,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 196,713"
+      },
+      {
+        "title": "不只是结婚而已官宣",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%BB%93%E5%A9%9A%E8%80%8C%E5%B7%B2%E5%AE%98%E5%AE%A3%23",
+        "source": "微博热搜",
+        "score": 191022,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 191,022"
+      },
+      {
+        "title": "高露洁 青稚",
+        "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%9C%B2%E6%B4%81%20%E9%9D%92%E7%A8%9A",
+        "source": "微博热搜",
+        "score": 180920,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 180,920"
+      },
+      {
+        "title": "青稚 练枪",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%20%E7%BB%83%E6%9E%AA",
+        "source": "微博热搜",
+        "score": 180149,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 180,149"
+      },
+      {
+        "title": "独生女转走母亲57万遗产遭外婆起诉",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E7%94%9F%E5%A5%B3%E8%BD%AC%E8%B5%B0%E6%AF%8D%E4%BA%B257%E4%B8%87%E9%81%97%E4%BA%A7%E9%81%AD%E5%A4%96%E5%A9%86%E8%B5%B7%E8%AF%89%23",
+        "source": "微博热搜",
+        "score": 177386,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 177,386"
+      },
+      {
+        "title": "男子捂杀女友一度无罪获赔33万",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E6%8D%82%E6%9D%80%E5%A5%B3%E5%8F%8B%E4%B8%80%E5%BA%A6%E6%97%A0%E7%BD%AA%E8%8E%B7%E8%B5%9433%E4%B8%87%23",
+        "source": "微博热搜",
+        "score": 174136,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 174,136"
+      },
+      {
+        "title": "小米18标准版实力全面Pro",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B318%E6%A0%87%E5%87%86%E7%89%88%E5%AE%9E%E5%8A%9B%E5%85%A8%E9%9D%A2Pro%23",
+        "source": "微博热搜",
+        "score": 173640,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 173,640"
+      },
+      {
+        "title": "全红婵每天雪上练习8小时",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%AF%8F%E5%A4%A9%E9%9B%AA%E4%B8%8A%E7%BB%83%E4%B9%A08%E5%B0%8F%E6%97%B6%23",
+        "source": "微博热搜",
+        "score": 173216,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 173,216"
+      },
+      {
+        "title": "iPhoneDuo绘画软件好逼真",
+        "url": "https://s.weibo.com/weibo?q=iPhoneDuo%E7%BB%98%E7%94%BB%E8%BD%AF%E4%BB%B6%E5%A5%BD%E9%80%BC%E7%9C%9F",
+        "source": "微博热搜",
+        "score": 172379,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 172,379"
+      },
+      {
+        "title": "朴时宇大发雷霆",
+        "url": "https://s.weibo.com/weibo?q=%E6%9C%B4%E6%97%B6%E5%AE%87%E5%A4%A7%E5%8F%91%E9%9B%B7%E9%9C%86",
+        "source": "微博热搜",
+        "score": 171428,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 171,428"
+      },
+      {
+        "title": "聊斋",
+        "url": "https://s.weibo.com/weibo?q=%E8%81%8A%E6%96%8B",
+        "source": "微博热搜",
+        "score": 167958,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 167,958"
+      },
+      {
+        "title": "全红婵新疆滑雪引关注",
+        "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%96%B0%E7%96%86%E6%BB%91%E9%9B%AA%E5%BC%95%E5%85%B3%E6%B3%A8",
+        "source": "微博热搜",
+        "score": 160553,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 160,553"
+      },
+      {
+        "title": "虞书欣云初令云包场内娱女星断层第一",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%91%E5%88%9D%E4%BB%A4%E4%BA%91%E5%8C%85%E5%9C%BA%E5%86%85%E5%A8%B1%E5%A5%B3%E6%98%9F%E6%96%AD%E5%B1%82%E7%AC%AC%E4%B8%80%23",
+        "source": "微博热搜",
+        "score": 160076,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 160,076"
+      },
+      {
+        "title": "女童遭猥亵决定书写主动邀约引争议",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%AB%A5%E9%81%AD%E7%8C%A5%E4%BA%B5%E5%86%B3%E5%AE%9A%E4%B9%A6%E5%86%99%E4%B8%BB%E5%8A%A8%E9%82%80%E7%BA%A6%E5%BC%95%E4%BA%89%E8%AE%AE%23",
+        "source": "微博热搜",
+        "score": 158549,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 158,549"
+      },
+      {
+        "title": "王安宇 漠河舞厅",
+        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AE%89%E5%AE%87%20%E6%BC%A0%E6%B2%B3%E8%88%9E%E5%8E%85",
+        "source": "微博热搜",
+        "score": 144070,
+        "time": "12-08 10:44",
+        "label": "新",
+        "category": "trending",
+        "desc": "热度 144,070"
+      },
+      {
+        "title": "不许这么用AI",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8D%E8%AE%B8%E8%BF%99%E4%B9%88%E7%94%A8AI%23",
+        "source": "微博热搜",
+        "score": 137253,
+        "time": "12-08 10:44",
+        "label": "",
+        "category": "trending",
+        "desc": "热度 137,253"
+      }
+    ]
+  }
+}
