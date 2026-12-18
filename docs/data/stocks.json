@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:26:11 CST",
+  "updated_at": "2026-12-18 12:38:39 CST",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -16,12 +16,11 @@
       "symbol": "MSFT",
       "name": "微软",
       "region": "us",
-      "price": 0,
-      "change": 0,
-      "change_pct": 0,
+      "price": 439.2,
+      "change": 16.92,
+      "change_pct": 4.01,
       "currency": "USD",
-      "updated": "--",
-      "error": true
+      "updated": "12:38"
     },
     {
       "symbol": "GOOGL",
