@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 19:41:26 CST",
+  "updated_at": "2026-12-20 00:44:33 CST",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -49,11 +49,12 @@
       "symbol": "META",
       "name": "Meta",
       "region": "us",
-      "price": 712.46,
-      "change": 34.55,
-      "change_pct": 5.1,
+      "price": 0,
+      "change": 0,
+      "change_pct": 0,
       "currency": "USD",
-      "updated": "19:41"
+      "updated": "--",
+      "error": true
     },
     {
       "symbol": "NVDA",
