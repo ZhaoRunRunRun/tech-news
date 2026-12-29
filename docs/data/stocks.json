@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:32:04 CST",
+  "updated_at": "2026-12-29 17:15:29 CST",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -60,11 +60,12 @@
       "symbol": "NVDA",
       "name": "英伟达",
       "region": "us",
-      "price": 141.85,
-      "change": 1.04,
-      "change_pct": 0.74,
+      "price": 0,
+      "change": 0,
+      "change_pct": 0,
       "currency": "USD",
-      "updated": "08:32"
+      "updated": "--",
+      "error": true
     },
     {
       "symbol": "TSLA",
